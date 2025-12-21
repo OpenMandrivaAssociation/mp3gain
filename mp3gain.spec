@@ -19,6 +19,7 @@ Patch2:		mp3gain_cflags.patch
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
 	
 
+BuildRequires:	make
 %description
 MP3Gain analyzes and adjusts mp3 files so that they have the same
 volume. It does not just do peak normalization, as many normalizers
