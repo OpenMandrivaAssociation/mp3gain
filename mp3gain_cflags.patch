@@ -1,5 +1,5 @@
---- mp3gain-1_5_2_r2-src/Makefile	2010-08-04 23:55:39.000000000 +0300
-+++ mp3gain-1_5_2_r2-src/Makefile.new	2010-08-07 07:55:41.602736432 +0300
+--- mp3gain-1_6_2-src/Makefile
++++ mp3gain-1_6_2-src/Makefile
 @@ -6,7 +6,7 @@
  
  CC?= gcc
